@@ -1,0 +1,31 @@
+%PDF-1.4 (simulated placeholder)
+
+ALEJANDRO MARTINEZ RUIZ
+Backend Developer
+
+CONTACT
+Email: alejandro.martinez@email.com
+GitHub: github.com/amartinez-dev
+Location: Guadalajara, Mexico
+
+EXPERIENCE
+
+Backend Developer — TechStartup MX (2023-Present)
+- Built and maintained REST APIs serving 50k+ daily requests using FastAPI and Python
+- Designed database schemas and migration strategies for PostgreSQL and SQLite
+- Implemented authentication and authorization flows (JWT, API keys, OAuth2)
+- Worked closely with frontend team on Next.js/React integration
+
+Junior Developer — WebAgency (2021-2023)
+- Full-stack development with Django and React
+- Wrote and maintained automated test suites (pytest, Jest)
+- Deployed applications on AWS (EC2, RDS, S3)
+
+EDUCATION
+B.S. Computer Science — Universidad de Guadalajara (2021)
+
+SKILLS
+Languages: Python, TypeScript, JavaScript, SQL
+Frameworks: FastAPI, Django, Next.js, React
+Databases: PostgreSQL, SQLite, Redis
+Tools: Git, Docker, AWS, Linux
